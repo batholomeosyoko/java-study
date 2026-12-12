@@ -4,14 +4,12 @@ public class Greeting {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        System.out.print("Enter your name: ");
-        String name = input.nextLine();
-
-        System.out.print("Enter your age: ");
+        System.out.print("Age: ");
         int age = input.nextInt();
+        System.out.print("Name: ");
+        String name = input.nextLine();
+        System.out.println("Name is [" + name + "]");
 
-        System.out.println("Hello " + name + "! In 5 years you will be " + (age + 5)+".");
-        input.close();
 
     }
 }
