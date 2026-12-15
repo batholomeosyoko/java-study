@@ -5,10 +5,10 @@ public class Calculator {
         Scanner input = new Scanner(System.in);
 
         System.out.print("Enter the first number: ");
-        Double num1 = input.nextDouble();
+        double num1 = input.nextDouble();
 
         System.out.print("Enter the second number: ");
-        Double num2 = input.nextDouble();
+        double num2 = input.nextDouble();
 
         System.out.println(num1 + " + " + num2 + " = " + (num1 + num2));
         System.out.println(num1 + " - " + num2 + " = " + (num1 - num2));
@@ -19,6 +19,7 @@ public class Calculator {
         } else {
             System.out.println(num1 + " / " + num2 + " = " + (num1 / num2));
         }
+        input.close();
     }
 
 }
