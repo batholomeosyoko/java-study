@@ -10,17 +10,15 @@ public class Calculator {
         System.out.print("Enter the second number: ");
         Double num2 = input.nextDouble();
 
-        if ( num2 == 0) {
-            System.out.println("Cannot devide by zero!");
-        }
-
-        input.close();
-
         System.out.println(num1 + " + " + num2 + " = " + (num1 + num2));
         System.out.println(num1 + " - " + num2 + " = " + (num1 - num2));
         System.out.println(num1 + " * " + num2 + " = " + (num1 * num2));
-        System.out.println(num1 + " / " + num2 + " = " + (num1 / num2));
+
+        if (num2 == 0) {
+            System.out.println("Cannot devide by zero!");
+        } else {
+            System.out.println(num1 + " / " + num2 + " = " + (num1 / num2));
+        }
     }
-    
 
 }
