@@ -15,18 +15,16 @@ public class BMI {
 
         if (weight <= 0 || height <= 0 ) {
             System.out.println("Invalid input!");
-        } else {
-        System.out.printf(" Your BMI is %.2f%n ",bmi);
-        }
-
-        if (bmi < 18.0) {
+        } else if (bmi < 18.0) {
             System.out.println("category: underweight");
         } else if (bmi < 25.0 ) {
             System.out.println("Category: Normal");
         } else if (bmi < 30) {
             System.out.println("category: Overweight");
-        } else {
+        } else if (bmi >30) {
             System.out.println("Category: Obese");
+        } else {
+        System.out.printf(" Your BMI is %.2f%n ",bmi);
         }
 
         input.close();
