@@ -15,7 +15,7 @@ public class Calculator {
         System.out.println(num1 + " * " + num2 + " = " + (num1 * num2));
 
         if (num2 == 0) {
-            System.out.println("Cannot devide by zero!");
+            System.out.println("Cannot divide by zero!");
         } else {
             System.out.println(num1 + " / " + num2 + " = " + (num1 / num2));
         }
