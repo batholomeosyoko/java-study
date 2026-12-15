@@ -11,7 +11,7 @@ public class BMI {
         System.out.print("Enter the height (m) of your body: ");
         double height = input.nextDouble();
 
-         double bmi = weight / (height * height);   
+        double bmi = weight / (height * height);   
 
         if (weight <= 0 || height <= 0 ) {
             System.out.println("Invalid input!");
